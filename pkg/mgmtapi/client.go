@@ -17,5 +17,6 @@ func NewManagementClient(ctx context.Context, client client.Client, namespace, d
 		return httphelper.NodeMgmtClient{}, err
 	}
 
-	return httphelper.NewMgmtClient(ctx, client, dc, nil)
+	// The CLI uses a non-cached client, so it can also serve as the direct API reader
+	return httphelper.NewMgmtClient(ctx, client, client, dc, nil)
 }
