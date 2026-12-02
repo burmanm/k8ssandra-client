@@ -1,3 +1,5 @@
+version: 2
+
 project_name: k8ssandra-client
 builds:
 - binary: "kubectl-k8ssandra"

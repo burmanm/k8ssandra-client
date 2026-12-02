@@ -1,0 +1,13 @@
+# k8s.io/kubernetes is only imported for the kube-scheduler plugins used in pkg/scheduler.
+# These advisories affect Kubernetes server components that this client never runs,
+# and they have no fixed version in the k8s.io/kubernetes Go module.
+
+[[IgnoredVulns]]
+id = "GO-2025-3521"
+effectiveUntil = 2027-06-01
+reason = "CVE-2025-1767: kubelet gitRepo volume issue; kubelet code is not used by k8ssandra-client"
+
+[[IgnoredVulns]]
+id = "GO-2025-3547"
+effectiveUntil = 2027-06-01
+reason = "CVE-2024-7598: kube-apiserver race condition; kube-apiserver code is not used by k8ssandra-client"
